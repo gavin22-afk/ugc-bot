@@ -1,0 +1,13 @@
+click>=8.1
+httpx>=0.27
+beautifulsoup4>=4.12
+instaloader>=4.10
+pyyaml>=6.0
+google-api-python-client>=2.100
+rich>=13.0
+python-dateutil>=2.9
+lxml>=5.0
+
+# Optional: TikTok support (requires additional setup)
+# TikTokApi>=6.0
+# playwright>=1.40

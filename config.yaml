@@ -1,0 +1,50 @@
+keywords:
+  - "study with me"
+  - "SAT prep"
+  - "AP exam study"
+  - "college study tips"
+  - "study motivation"
+  - "math tutoring"
+  - "med school study"
+  - "engineering student"
+  - "study vlog"
+  - "organic chemistry"
+
+platforms:
+  - instagram
+  - youtube
+  # - tiktok  # Uncomment after running: pip install TikTokApi playwright && playwright install chromium
+
+filters:
+  min_followers: 5000
+  max_followers: 200000
+  require_email: true
+  max_age_days: 30
+
+output:
+  file_path: "output.csv"
+  encoding: "utf-8"
+
+rate_limiting:
+  tiktok_delay_seconds: 2.5
+  instagram_delay_seconds: 3.0
+  youtube_delay_seconds: 1.0
+  max_retries: 3
+  retry_backoff_seconds: 5
+
+api_keys:
+  youtube_data_api_v3: ""  # Get free key at console.cloud.google.com -> Enable YouTube Data API v3
+
+scraping:
+  results_per_keyword: 20
+  linktree_follow: true
+  link_in_bio_domains:
+    - linktr.ee
+    - koji.to
+    - beacons.ai
+    - allmylinks.com
+    - bio.site
+    - tap.bio
+    - linkin.bio
+    - stan.store
+    - campsite.bio
